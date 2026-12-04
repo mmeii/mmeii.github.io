@@ -1,5 +1,5 @@
 // Cloudflare Workers config: serves the Vite build output (dist/) as a static site.
-// Deployed automatically by Cloudflare Workers Builds on every push to main.
+// Deployed by .github/workflows/deploy.yml on every push to main.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "iammei-portfolio",
