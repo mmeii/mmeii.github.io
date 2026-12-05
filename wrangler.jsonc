@@ -1,0 +1,11 @@
+// Cloudflare Workers config: serves the Vite build output (dist/) as a static site.
+// Deployed by .github/workflows/deploy.yml on every push to main.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "iammei-portfolio",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
